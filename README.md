@@ -133,6 +133,10 @@ I'm a **Computer Science Engineering student** at Galgotias College of Engineeri
 ## 📊 GitHub Stats
 
 <p align="center">
+  <img src="assets/languages.svg" alt="Most used languages" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=aayush-as69&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
