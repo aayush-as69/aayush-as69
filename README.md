@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Aayush+Singh!;I+build+AI+tools+that+show+their+evidence;Full-Stack+%26+AI+Systems+Builder;Building+as+STARTEND" alt="Hi there, I'm Aayush Singh! I build AI tools that show their evidence." />
+  <a href="https://aayush.isonewho.codes">
+    <img src="assets/typing.svg" alt="Hi there, I'm Aayush Singh! I build AI tools that show their evidence." />
   </a>
 </p>
 
@@ -131,11 +131,6 @@ I'm a **Computer Science Engineering student** at Galgotias College of Engineeri
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aayush-as69&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayush-as69&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aayush-as69&theme=tokyonight&hide_border=true" alt="GitHub streak" />
